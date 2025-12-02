@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="WebNox - Professional Web Development Services" />
+
+  <title>WebNox - Professional Web Development</title>
+
+  <!-- Fav Icon -->
+  <link rel="icon" type="image/x-icon" href="assets/imgs/logo/logo.png" />
+
+  <!-- Dependencies CSS Files -->
+  <link rel="stylesheet" href="assets/vandor/bootstrap/bootstrap.min.css" />
+  <link rel="stylesheet" href="assets/vandor/fontawesome/fontawesome-pro.min.css" />
+  <link rel="stylesheet" href="assets/vandor/swiper/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="assets/vandor/menu/meanmenu.min.css" />
+  <link rel="stylesheet" href="assets/vandor/popup/magnific-popup.css" />
+  <link rel="stylesheet" href="assets/vandor/nice-select/nice-select.css" />
+  <link rel="stylesheet" href="assets/vandor/wow/animate.css" />
+  <link rel="stylesheet" href="assets/vandor/odometer/odometer-theme-default.css">
+
+  <!-- Template Main CSS File -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+  
+  <style>
+    /* Custom styles for single page navigation */
+    .single-page-section {
+      scroll-margin-top: 100px;
+    }
+    .active-menu-item {
+      color: #4CAF50 !important;
+      font-weight: bold;
+    }
+    .project-item {
+      position: relative;
+      overflow: hidden;
+      border-radius: 10px;
+      margin-bottom: 30px;
+    }
+    .project-image {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+    .project-item:hover .project-image {
+      transform: scale(1.05);
+    }
+    .project-overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(transparent, rgba(0,0,0,0.8));
+      color: white;
+      padding: 20px;
+      transform: translateY(100%);
+      transition: transform 0.3s ease;
+    }
+    .project-item:hover .project-overlay {
+      transform: translateY(0);
+    }
+    .view-link {
+      color: #4CAF50;
+      text-decoration: none;
+      font-weight: bold;
+      display: inline-block;
+      margin-top: 10px;
+    }
+    .view-link:hover {
+      text-decoration: underline;
+    }
+    .price-tag {
+      background: #4CAF50;
+      color: white;
+      padding: 8px 15px;
+      border-radius: 5px;
+      display: inline-block;
+      margin: 15px 0;
+      font-weight: bold;
+    }
+    .contact-methods .method-item {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 20px;
+      padding: 15px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 8px;
+    }
+    .method-item i {
+      font-size: 24px;
+      margin-right: 15px;
+      color: #4CAF50;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="loader-wrap">
+    <svg viewBox="0 0 1000 1000" preserveAspectRatio="none">
+      <path id="svg" d="M0,1005S175,995,500,995s500,5,500,5V0H0Z"></path>
+    </svg>
+
+    <div class="loader-wrap-heading">
+      <div class="load-text">
+        <span>W</span>
+        <span>E</span>
+        <span>B</span>
+        <span>N</span>
+        <span>O</span>
+        <span>X</span>
+        
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll to top -->
+  <div class="progress-wrap">
+    <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+      <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"></path>
+    </svg>
+  </div>
+
+  <!-- side toggle start -->
+  <aside class="fix">
+    <div class="side-info">
+      <div class="side-info-content">
+        <div class="offset-widget offset-header">
+          <div class="offset-logo">
+            <a href="#home">
+              <img class="show-light" src="assets/imgs/logo/logo.png
+              " alt="site logo" style="height: 81px;
+    width: 211px;"/>
+            </a>
+          </div>
+          <button id="side-info-close" class="side-info-close">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+        <div class="mobile-menu d-xl-none fix">
+          <nav class="main-menu">
+            <ul>
+              <li><a href="#home" class="mobile-nav-link">Home</a></li>
+              <li><a href="#about" class="mobile-nav-link">About</a></li>
+              <li><a href="#services" class="mobile-nav-link">Services</a></li>
+              <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+              <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="offset-button">
+          <a href="#contact" class="rr-btn">
+            <span class="btn-wrap">
+              <span class="text-one">Let's Talk</span>
+              <span class="text-two">Let's Talk</span>
+            </span>
+          </a>
+        </div>
+        <div class="offset-widget-box">
+          <h2 class="title">Contact US</h2>
+          <div class="contact-meta">
+            <div class="contact-item">
+              <span class="icon"><i class="fa-solid fa-location-dot"></i></span>
+              <span class="text">India (Remote Services Worldwide)</span>
+            </div>
+            <div class="contact-item">
+              <span class="icon"><i class="fa-solid fa-envelope"></i></span>
+              <span class="text"><a href="mailto:webnox241@gmail.com">webnox241@gmail.com</a></span>
+            </div>
+            <div class="contact-item">
+              <span class="icon"><i class="fa-solid fa-phone"></i></span>
+              <span class="text"><a href="tel:+918111822008">+91 81118 22008</a></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </aside>
+  <div class="offcanvas-overlay"></div>
+  <!-- side toggle end -->
+
+  <div class="has-smooth" id="has_smooth"></div>
+  <div id="smooth-wrapper">
+    <div id="smooth-content">
+      <!-- Header area start -->
+      <header class="header-area header-area-2">
+        <div class="header-main">
+          <div class="container rr-container-1800">
+            <div class="header-area__inner">
+              <div class="header__logo">
+                <a href="#home">
+                  <img src="assets/imgs/logo/logo.png" class="normal-logo" alt="WebNox Logo" style="height: 81px;
+    width: 211px;"/>
+                </a>
+              </div>
+              <div class="header__nav">
+                <nav class="main-menu">
+                  <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                  </ul>
+                </nav>
+              </div>
+              <div class="header-right">
+                <a href="#contact" class="rr-btn-green green-2">
+                  <span class="btn-wrap">
+                    <span class="text-one"><i class="fa-solid fa-arrow-turn-down-right"></i>CONTACT WITH US
+                    </span>
+                    <span class="text-two"><i class="fa-solid fa-arrow-turn-down-right"></i>CONTACT WITH US
+                    </span>
+                  </span>
+                </a>
+
+                <div class="header__navicon d-xl-none">
+                  <div class="side-toggle">
+                    <a class="bar-icon" href="javascript:void(0)">
+                      <span class="bg-white"></span>
+                      <span class="bg-white"></span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+      <!-- Header area end -->
+
+      <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-2__area single-page-section">
+          <div class="hero-2__inner" data-background="assets/imgs/home-2/hero-shape.png">
+            <div class="container rr-container-1800">
+              <div class="hero-2__content">
+                <div class="hero-2__top">
+                  <div class="text wow fadeInUp" data-wow-delay="0.3s">
+                    <p>Professional web solutions with fast delivery, affordable pricing, and exceptional quality</p>
+                    <a href="#contact">start your project <i class="fa-solid fa-arrow-right"></i></a>
+                  </div>
+                  <h1 class="sub-title rr-title-anim-2">We create stunning websites and powerful web applications that drive results for your business</h1>
+                </div>
+                <div class="hero-2__bottom">
+                  <h1 class="title">Web<span><img data-speed="0.7" src="assets/imgs/home-2/robot.png" alt="Web Development"></span>Nox</h1>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="expertise-2 rr-bg-primary section-spacing single-page-section">
+          <div class="container rr-container-1800">
+            <div class="section-title-2__wrapper">
+              <div class="shape"><img src="assets/imgs/home-2/expertise-shape.png" alt="image"></div>
+              <h2 class="title text-center wow fadeInUp" data-wow-delay="0.3s"><span>Why Choose</span> WebNox? <br>
+                We deliver quality code with ongoing support, <span>ensuring</span> <br>
+                your digital success with every project we undertake</h2>
+            </div>
+            <div class="swiper expertise-2-active">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <div class="expertise-2__item wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="shape-1"><i class="fa-solid fa-angle-left"></i></div>
+                    <div class="shape-2"><i class="fa-solid fa-angle-right"></i></div>
+
+                    <span class="number">01</span>
+                    <h2 class="title">Affordable <br>Pricing</h2>
+                    <p class="desc">
+                      Transparent pricing with no hidden costs. Quality solutions that fit your budget.
+                    </p>
+                    <a class="arrow" href="#services">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <g clip-path="url(#clip0_55_1966)">
+                          <path d="M22.4072 7.32644C19.2825 11.7297 12.7328 12.4507 7.77783 8.93457" stroke="white"
+                            stroke-width="2" stroke-miterlimit="10" />
+                          <path d="M25.7193 21.6667C20.7656 18.1514 19.2816 11.7312 22.4071 7.32674" stroke="white"
+                            stroke-width="2" stroke-miterlimit="10" />
+                          <path d="M22.4071 7.32695L9.67529 25.2686" stroke="white" stroke-width="2"
+                            stroke-miterlimit="10" />
+                        </g>
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="expertise-2__item wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="shape-1"><i class="fa-solid fa-angle-left"></i></div>
+                    <div class="shape-2"><i class="fa-solid fa-angle-right"></i></div>
+
+                    <span class="number">02</span>
+                    <h2 class="title">Quality <br>Code</h2>
+                    <p class="desc">
+                      Clean, efficient, and maintainable code following best practices and latest standards.
+                    </p>
+                    <a class="arrow" href="#services">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <g clip-path="url(#clip0_55_1966)">
+                          <path d="M22.4072 7.32644C19.2825 11.7297 12.7328 12.4507 7.77783 8.93457" stroke="white"
+                            stroke-width="2" stroke-miterlimit="10" />
+                          <path d="M25.7193 21.6667C20.7656 18.1514 19.2816 11.7312 22.4071 7.32674" stroke="white"
+                            stroke-width="2" stroke-miterlimit="10" />
+                          <path d="M22.4071 7.32695L9.67529 25.2686" stroke="white" stroke-width="2"
+                            stroke-miterlimit="10" />
+                        </g>
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="expertise-2__item wow fadeInUp" data-wow-delay="0.6s">
+                    <div class="shape-1"><i class="fa-solid fa-angle-left"></i></div>
+                    <div class="shape-2"><i class="fa-solid fa-angle-right"></i></div>
+
+                    <span class="number">03</span>
+                    <h2 class="title">Ongoing <br>Support</h2>
+                    <p class="desc">
+                      Continuous support and maintenance to keep your digital solutions running smoothly.
+                    </p>
+                    <a class="arrow" href="#contact">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <g clip-path="url(#clip0_55_1966)">
+                          <path d="M22.4072 7.32644C19.2825 11.7297 12.7328 12.4507 7.77783 8.93457" stroke="white"
+                            stroke-width="2" stroke-miterlimit="10" />
+                          <path d="M25.7193 21.6667C20.7656 18.1514 19.2816 11.7312 22.4071 7.32674" stroke="white"
+                            stroke-width="2" stroke-miterlimit="10" />
+                          <path d="M22.4071 7.32695L9.67529 25.2686" stroke="white" stroke-width="2"
+                            stroke-miterlimit="10" />
+                        </g>
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Stats Section -->
+            
+          </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="service-2__area section-spacing rr-bg-gray rr-ov-hidden single-page-section">
+          <div class="container rr-container-1800">
+            <div class="section-title-2__wrapper">
+              <div class="shape"><img src="assets/imgs/home-2/servics-shape.png" alt="image not found"></div>
+              <h2 class="title text-center wow fadeInUp" data-wow-delay="0.3s">Our Services<br>Comprehensive web solutions tailored to your business needs</h2>
+            </div>
+            <div class="row mb-minus-30">
+              <div class="col-lg-4 col-md-6">
+                <div class="service-2__item wow fadeInUp" data-wow-delay="0.3s">
+                  <a href="#" class="rr-btn-green green-2">
+                    <span class="btn-wrap">
+                      <span class="text-one"><i class="fa-solid fa-arrow-turn-down-right"></i>SERVICE 01
+                      </span>
+                      <span class="text-two"><i class="fa-solid fa-arrow-turn-down-right"></i>SERVICE 01
+                      </span>
+                    </span>
+                  </a>
+                  <h2 class="title">Business Websites</h2>
+                  <p>Professional static or dynamic websites with contact forms, galleries, and Google Maps integration. Perfect for small businesses and startups looking to establish their online presence.</p>
+                  <ul class="service-2__list">
+                    <li>
+                      <span>
+                        <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <g opacity="0.1">
+                            <line x1="9.5" x2="9.5" y2="7" stroke="#101010" />
+                            <line x1="9.5" y1="12" x2="9.5" y2="19" stroke="#101010" />
+                            <line x1="12" y1="9.5" x2="19" y2="9.5" stroke="#101010" />
+                            <line y1="9.5" x2="7" y2="9.5" stroke="#101010" />
+                          </g>
+                        </svg>
+                      </span>
+                      Fully Responsive Design
+                    </li>
+                    <li>
+                      <span>
+                        <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <g opacity="0.1">
+                            <line x1="9.5" x2="9.5" y2="7" stroke="#101010" />
+                            <line x1="9.5" y1="12" x2="9.5" y2="19" stroke="#101010" />
+                            <line x1="12" y1="9.5" x2="19" y2="9.5" stroke="#101010" />
+                            <line y1="9.5" x2="7" y2="9.5" stroke="#101010" />
+                          </g>
+                        </svg>
+                      </span>
+                      SEO Optimization
+                    </li>
+                    <li>
+                      <span>
+                        <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <g opacity="0.1">
+                            <line x1="9.5" x2="9.5" y2="7" stroke="#101010" />
+                            <line x1="9.5" y1="12" x2="9.5" y2="19" stroke="#101010" />
+                            <line x1="12" y1="9.5" x2="19" y2="9.5" stroke="#101010" />
+                            <line y1="9.5" x2="7" y2="9.5" stroke="#101010" />
+                          </g>
+                        </svg>
+                      </span>
+                      Contact Form Integration
+                    </li>
+                  </ul>
+                  <div class="price-tag">Starting at ₹3,500</div>
+                  <a class="more-btn" href="#contact">
+                    Get Quote
+                  </a>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6">
+                <div class="service-2__item wow fadeInUp" data-wow-delay="0.5s">
+                  <a href="#" class="rr-btn-green green-2">
+                    <span class="btn-wrap">
+                      <span class="text-one"><i class="fa-solid fa-arrow-turn-down-right"></i>SERVICE 02
+                      </span>
+                      <span class="text-two"><i class="fa-solid fa-arrow-turn-down-right"></i>SERVICE 02
+                      </span>
+                    </span>
+                  </a>
+                  <h2 class="title">Web Applications</h2>
+                  <p>Custom web apps with booking systems, inventory management, and admin panels using PHP + MySQL. Ideal for growing businesses needing advanced functionality.</p>
+                  <ul class="service-2__list">
+                    <li>
+                      <span>
+                        <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <g opacity="0.1">
+                            <line x1="9.5" x2="9.5" y2="7" stroke="#101010" />
+                            <line x1="9.5" y1="12" x2="9.5" y2="19" stroke="#101010" />
+                            <line x1="12" y1="9.5" x2="19" y2="9.5" stroke="#101010" />
+                            <line y1="9.5" x2="7" y2="9.5" stroke="#101010" />
+                          </g>
+                        </svg>
+                      </span>
+                      Custom Functionality
+                    </li>
+                    <li>
+                      <span>
+                        <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <g opacity="0.1">
+                            <line x1="9.5" x2="9.5" y2="7" stroke="#101010" />
+                            <line x1="9.5" y1="12" x2="9.5" y2="19" stroke="#101010" />
+                            <line x1="12" y1="9.5" x2="19" y2="9.5" stroke="#101010" />
+                            <line y1="9.5" x2="7" y2="9.5" stroke="#101010" />
+                          </g>
+                        </svg>
+                      </span>
+                      Admin Panel Included
+                    </li>
+                    <li>
+                      <span>
+                        <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <g opacity="0.1">
+                            <line x1="9.5" x2="9.5" y2="7" stroke="#101010" />
+                            <line x1="9.5" y1="12" x2="9.5" y2="19" stroke="#101010" />
+                            <line x1="12" y1="9.5" x2="19" y2="9.5" stroke="#101010" />
+                            <line y1="9.5" x2="7" y2="9.5" stroke="#101010" />
+                          </g>
+                        </svg>
+                      </span>
+                      Database Integration
+                    </li>
+                  </ul>
+                  <div class="price-tag">Starting at ₹8,000</div>
+                  <a class="more-btn" href="#contact">
+                    Get Quote
+                  </a>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6">
+                <div class="service-2__item wow fadeInUp" data-wow-delay="0.7s">
+                  <a href="#" class="rr-btn-green green-2">
+                    <span class="btn-wrap">
+                      <span class="text-one"><i class="fa-solid fa-arrow-turn-down-right"></i>SERVICE 03
+                      </span>
+                      <span class="text-two"><i class="fa-solid fa-arrow-turn-down-right"></i>SERVICE 03
+                      </span>
+                    </span>
+                  </a>
+                  <h2 class="title">Hosting & Deployment</h2>
+                  <p>Complete domain registration, hosting setup, Google My Business integration, and deployment services. We handle all technical aspects to get your site live.</p>
+                  <ul class="service-2__list">
+                    <li>
+                      <span>
+                        <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <g opacity="0.1">
+                            <line x1="9.5" x2="9.5" y2="7" stroke="#101010" />
+                            <line x1="9.5" y1="12" x2="9.5" y2="19" stroke="#101010" />
+                            <line x1="12" y1="9.5" x2="19" y2="9.5" stroke="#101010" />
+                            <line y1="9.5" x2="7" y2="9.5" stroke="#101010" />
+                          </g>
+                        </svg>
+                      </span>
+                      Domain Registration
+                    </li>
+                    <li>
+                      <span>
+                        <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <g opacity="0.1">
+                            <line x1="9.5" x2="9.5" y2="7" stroke="#101010" />
+                            <line x1="9.5" y1="12" x2="9.5" y2="19" stroke="#101010" />
+                            <line x1="12" y1="9.5" x2="19" y2="9.5" stroke="#101010" />
+                            <line y1="9.5" x2="7" y2="9.5" stroke="#101010" />
+                          </g>
+                        </svg>
+                      </span>
+                      Web Hosting Setup
+                    </li>
+                    <li>
+                      <span>
+                        <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <g opacity="0.1">
+                            <line x1="9.5" x2="9.5" y2="7" stroke="#101010" />
+                            <line x1="9.5" y1="12" x2="9.5" y2="19" stroke="#101010" />
+                            <line x1="12" y1="9.5" x2="19" y2="9.5" stroke="#101010" />
+                            <line y1="9.5" x2="7" y2="9.5" stroke="#101010" />
+                          </g>
+                        </svg>
+                      </span>
+                      SSL Certificate
+                    </li>
+                  </ul>
+                  <div class="price-tag">Setup charged separately</div>
+                  <a class="more-btn" href="#contact">
+                    Get Quote
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Parallax Image -->
+        <div class="parallax-view rr-ov-hidden">
+  <img 
+    data-speed="0.8" 
+    src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1600"
+    alt="Web Development Parallax Image"
+    style="width:100%; height: 900px;"
+  >
+</div>
+
+
+        <!-- Projects Section (Original Position) -->
+        <section id="projects" class="identity-2 rr-bg-primary section-spacing single-page-section">
+  <div class="container rr-container-1800">
+    <div class="section-title-2__wrapper">
+      <h2 class="title wow fadeInUp" data-wow-delay="0.3s">
+        Our Recent Projects<br>
+        Check out some of our latest work across various industries
+      </h2>
+
+      <div class="btn-wrap wow fadeInUp" data-wow-delay="0.3s">
+        <a class="btn-big" href="#contact">
+          <svg width="31" height="31" viewBox="0 0 31 31" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g clip-path="url(#clip0_55_1800)">
+              <path d="M21.7026 6.36452C18.5779 10.7678 12.0282 11.4888 7.07324 7.97266" stroke="white"
+                stroke-width="2" stroke-miterlimit="10" />
+              <path d="M25.0147 20.7048C20.061 17.1895 18.577 10.7693 21.7025 6.36483" stroke="white"
+                stroke-width="2" stroke-miterlimit="10" />
+              <path d="M21.7025 6.36504L8.9707 24.3066" stroke="white" stroke-width="2"
+                stroke-miterlimit="10" />
+            </g>
+            <defs>
+              <clipPath id="clip0_55_1800">
+                <rect width="22" height="22" fill="white" transform="translate(0 17.9414) rotate(-54.6395)" />
+              </clipPath>
+            </defs>
+          </svg>
+          VIEW ALL PROJECTS
+        </a>
+      </div>
+    </div>
+
+
+    <!-- Projects Grid -->
+    <div class="row mt-5">
+
+      <!-- Project 1 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="project-item wow fadeInUp" data-wow-delay="0.3s">
+          <img src="https://images.unsplash.com/photo-1508873535684-277a3cbcc4e8?w=800" 
+               alt="Ezer Project" class="project-image">
+          <div class="project-overlay">
+            <h5 class="title">Ezer Project</h5>
+            <p>Simple, practical site with clear, actionable strategy sections and smooth reading flow.</p>
+            <a href="#" class="view-link">View Live Website →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="project-item wow fadeInUp" data-wow-delay="0.5s">
+          <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?w=800" 
+               alt="Masterdentel" class="project-image">
+          <div class="project-overlay">
+            <h5 class="title">Masterdentel</h5>
+            <p>Friendly, caring dentistry site highlighting general, cosmetic & specialist treatments.</p>
+            <a href="#" class="view-link">View Live Website →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="project-item wow fadeInUp" data-wow-delay="0.7s">
+          <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800" 
+               alt="Alrashidi" class="project-image">
+          <div class="project-overlay">
+            <h5 class="title">Alrashidi</h5>
+            <p>Business website with clean design and clear service offerings.</p>
+            <a href="#" class="view-link">View Live Website →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="project-item wow fadeInUp" data-wow-delay="0.3s">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800" 
+               alt="Anthony Peters Management" class="project-image">
+          <div class="project-overlay">
+            <h5 class="title">Anthony Peters Management</h5>
+            <p>Management consulting website with strategic insight and measurable impact.</p>
+            <a href="#" class="view-link">View Live Website →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 5 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="project-item wow fadeInUp" data-wow-delay="0.5s">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800" 
+               alt="AEX Digital Marketing" class="project-image">
+          <div class="project-overlay">
+            <h5 class="title">AEX Digital Marketing</h5>
+            <p>Digital marketing agency website with modern design and clear service offerings.</p>
+            <a href="#" class="view-link">View Live Website →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 6 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="project-item wow fadeInUp" data-wow-delay="0.7s">
+          <img src="https://images.unsplash.com/photo-1551033406-611cf9a28f67?w=800" 
+               alt="Shop Softwear" class="project-image">
+          <div class="project-overlay">
+            <h5 class="title">Shop Softwear</h5>
+            <p>Ecommerce storefront with product listings, cart system, and clean modular structure.</p>
+            <a href="#" class="view-link">View Live Website →</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+        <!-- Development Process -->
+        <section class="milestone-2__area section-spacing rr-pos-rel">
+          <div class="milestone-2__inner">
+            <div class="container rr-container-1800">
+              <div class="section-title-2__wrapper">
+                <h2 class="title text-center wow fadeInUp" data-wow-delay="0.3s">Our Development Process<br>A streamlined approach to deliver quality results on time</h2>
+              </div>
+            </div>
+            <div class="milestone-2__wrapper">
+              <div class="swiper milestone-2__active">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <div class="milestone-2__item wow fadeInUp" data-wow-delay="0.3s">
+                      <div class="milestone-2__content">
+                        <span>Step 01</span>
+                        <h6 class="title">Discovery & Planning</h6>
+                        <p>We discuss your requirements, goals, and target audience to create a detailed project plan.</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="milestone-2__item wow fadeInUp" data-wow-delay="0.5s">
+                      <div class="milestone-2__content">
+                        <span>Step 02</span>
+                        <h6 class="title">Design & Prototyping</h6>
+                        <p>We create wireframes and design mockups for your approval before starting development.</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="milestone-2__item wow fadeInUp" data-wow-delay="0.7s">
+                      <div class="milestone-2__content">
+                        <span>Step 03</span>
+                        <h6 class="title">Development</h6>
+                        <p>Our developers build your website or application using the latest technologies and best practices.</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="milestone-2__item wow fadeInUp" data-wow-delay="0.9s">
+                      <div class="milestone-2__content">
+                        <span>Step 04</span>
+                        <h6 class="title">Testing & Launch</h6>
+                        <p>We thoroughly test your project across devices and browsers before deploying it to a live server.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="milestone-2__bottom">
+            <div class="milestone-2__shape">
+              <img src="assets/imgs/home-2/milestone/line.png" alt="image">
+            </div>
+            <div class="navigation">
+              <button class="milestone-2-prev"></button>
+              <button class="milestone-2-next"></button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Counter Section -->
+        
+        <!-- Contact Section -->
+        <section id="contact" class="contact-area single-page-section">
+          <div class="contact__inner section-spacing">
+            <div class="container">
+              <div class="contact__wrapper">
+                <div class="contact-us__form-wrapper">
+                  <h2 class="title wow fadeInUp" data-wow-delay="0.3s">Get In Touch<br>Ready to start your project? Contact us today for a free consultation!</h2>
+                  <form class="contact-us__form" id="contact-us__form" method="POST" action="./mail.php">
+                    <div class="row">
+                      <div class="col-sm-6">
+                        <div class="contact-us__input wow fadeInLeft" data-wow-delay=".4s">
+                          <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                      </div>
+                      <div class="col-sm-6">
+                        <div class="contact-us__input wow fadeInLeft" data-wow-delay=".5s">
+                          <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+                      </div>
+                      <div class="col-sm-6">
+                        <div class="contact-us__input wow fadeInLeft" data-wow-delay=".5s">
+                          <input type="tel" id="phone" placeholder="Phone Number" required>
+                        </div>
+                      </div>
+                      <div class="col-sm-6">
+                        <div class="contact-us__input wow fadeInLeft" data-wow-delay=".5s">
+                          <select id="service" required>
+                            <option value="">Select Service</option>
+                            <option value="website">Business Website</option>
+                            <option value="webapp">Web Application</option>
+                            <option value="ecommerce">E-commerce Store</option>
+                            <option value="hosting">Hosting & Deployment</option>
+                            <option value="other">Other</option>
+                          </select>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="contact-us__textarea wow fadeInLeft" data-wow-delay=".7s">
+                          <textarea name="message" id="message" cols="30" rows="5" placeholder="Tell us about your project requirements, timeline, and budget" required></textarea>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <button type="submit" class="btn-black wow fadeInLeft" data-wow-delay=".8s">
+                          Submit
+                        </button>
+                      </div>
+                    </div>
+                  </form>
+                </div>
+                <div class="contact__info">
+                  <h4 class="title wow fadeInUp" data-wow-delay="0.3s"> <i class="fa-solid fa-phone"></i> Contact Info</h4>
+
+                  <div class="contact-methods">
+                    <div class="method-item">
+                      <i class="fa-brands fa-whatsapp"></i>
+                      <div>
+                        <h6>WhatsApp</h6>
+                        <p>+91 81118 22008</p>
+                        <p>+91 9778237224</p>
+                      </div>
+                    </div>
+                    <div class="method-item">
+                      <i class="fa-solid fa-phone"></i>
+                      <div>
+                        <h6>Phone Call</h6>
+                        <p>+91 81118 22008</p>
+                        <p>+91 9778237224</p>
+                      </div>
+                    </div>
+                    <div class="method-item">
+                      <i class="fa-solid fa-envelope"></i>
+                      <div>
+                        <h6>Email Us</h6>
+                        <p>webnox241@gmail.com</p>
+                        <p>webnox241@gmail.com</p>
+                      </div>
+                    </div>
+                    <div class="method-item">
+                      <i class="fa-solid fa-clock"></i>
+                      <div>
+                        <h6>Response Time</h6>
+                        <p>Within 2 hours during business hours</p>
+                        <p>24/7 for urgent projects</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <section class="counter-2 rr-bg-primary section-spacing" style="    margin-top: -20px;">
+          <div class="container rr-container-1800">
+            <div class="section-title-2__wrapper">
+              <h2 class="title text-center wow fadeInUp" data-wow-delay="0.3s">Our Achievements in Numbers<br>
+                Trusted by businesses worldwide for quality web solutions</h2>
+            </div>
+
+            <div class="counter-2__wrapper">
+              <div class="row mb-minus-30">
+                <div class="col-md-6 col-lg-3">
+                  <div class="counter-2__item wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="shape-1"><i class="fa-solid fa-angle-left"></i></div>
+                    <div class="shape-2"><i class="fa-solid fa-chevron-right"></i></div>
+                    <h2 class="title"><span class="odometer" data-count="50">0</span>+</h2>
+                    <p>Successful<br>Projects</p>
+                  </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                  <div class="counter-2__item wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="shape-1"><i class="fa-solid fa-angle-left"></i></div>
+                    <div class="shape-2"><i class="fa-solid fa-chevron-right"></i></div>
+                    <h2 class="title"><span class="odometer" data-count="40">0</span>+</h2>
+                    <p>Satisfied<br>Clients</p>
+                  </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                  <div class="counter-2__item wow fadeInUp" data-wow-delay="0.7s">
+                    <div class="shape-1"><i class="fa-solid fa-angle-left"></i></div>
+                    <div class="shape-2"><i class="fa-solid fa-chevron-right"></i></div>
+                    <h2 class="title"><span class="odometer" data-count="5">0</span>+</h2>
+                    <p>Years of<br>Excellence</p>
+                  </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                  <div class="counter-2__item wow fadeInUp" data-wow-delay="0.9s">
+                    <div class="shape-1"><i class="fa-solid fa-angle-left"></i></div>
+                    <div class="shape-2"><i class="fa-solid fa-chevron-right"></i></div>
+                    <h2 class="title"><span class="odometer" data-count="100">0</span>%</h2>
+                    <p>Client<br>Satisfaction</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Footer -->
+<footer class="footer-main" style="background:#101010; color:#fff; padding:60px 0 20px 0; font-family:Arial, sans-serif;">
+  <div class="container rr-container-1800" style="margin:auto;">
+    
+    <div class="row" style="display:flex; flex-wrap:wrap;">
+
+      <!-- Logo & About -->
+      <div class="col-lg-4 col-md-6" style="flex:1; min-width:250px; padding:15px;">
+        <div class="footer-widget">
+          <a href="#home" class="footer-logo">
+            <img src="assets/imgs/logo/logo.png" alt="WebNox Logo" style="height:70px; width:180px;">
+          </a>
+
+          <p class="footer-description" style="color:#ccc; line-height:1.6; margin-top:15px;">
+            WebNox delivers professional web development solutions with fast delivery,
+            affordable pricing, and exceptional quality. We help businesses establish
+            their digital presence with stunning websites and powerful web applications.
+          </p>
+
+          <div class="social-links" style="margin-top:15px;">
+            <a href="#" style="color:#fff; margin-right:15px; font-size:18px;"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" style="color:#fff; margin-right:15px; font-size:18px;"><i class="fab fa-twitter"></i></a>
+            <a href="#" style="color:#fff; margin-right:15px; font-size:18px;"><i class="fab fa-instagram"></i></a>
+            <a href="#" style="color:#fff; margin-right:15px; font-size:18px;"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" style="color:#fff; margin-right:15px; font-size:18px;"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-lg-2 col-md-6" style="flex:1; min-width:200px; padding:15px;">
+        <div class="footer-widget">
+          <h4 class="footer-title" style="color:#fff; margin-bottom:15px;">Quick Links</h4>
+          <ul class="footer-links" style="list-style:none; padding:0;">
+            <li><a href="#home" style="color:#ccc; text-decoration:none; display:block; margin-bottom:8px;"><i class="fas fa-chevron-right"></i> Home</a></li>
+            <li><a href="#about" style="color:#ccc; text-decoration:none; display:block; margin-bottom:8px;"><i class="fas fa-chevron-right"></i> About</a></li>
+            <li><a href="#services" style="color:#ccc; text-decoration:none; display:block; margin-bottom:8px;"><i class="fas fa-chevron-right"></i> Services</a></li>
+            <li><a href="#projects" style="color:#ccc; text-decoration:none; display:block; margin-bottom:8px;"><i class="fas fa-chevron-right"></i> Projects</a></li>
+            <li><a href="#contact" style="color:#ccc; text-decoration:none; display:block; margin-bottom:8px;"><i class="fas fa-chevron-right"></i> Contact</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Services -->
+      <div class="col-lg-3 col-md-6" style="flex:1; min-width:200px; padding:15px;">
+        <div class="footer-widget">
+          <h4 class="footer-title" style="color:#fff; margin-bottom:15px;">Our Services</h4>
+          <ul class="footer-links" style="list-style:none; padding:0;">
+            <li><a href="#services" style="color:#ccc; text-decoration:none; display:block; margin-bottom:8px;"><i class="fas fa-chevron-right"></i> Business Websites</a></li>
+            <li><a href="#services" style="color:#ccc; text-decoration:none; display:block; margin-bottom:8px;"><i class="fas fa-chevron-right"></i> Web Applications</a></li>
+            <li><a href="#services" style="color:#ccc; text-decoration:none; display:block; margin-bottom:8px;"><i class="fas fa-chevron-right"></i> E-commerce Stores</a></li>
+            <li><a href="#services" style="color:#ccc; text-decoration:none; display:block; margin-bottom:8px;"><i class="fas fa-chevron-right"></i> Hosting & Deployment</a></li>
+            <li><a href="#services" style="color:#ccc; text-decoration:none; display:block; margin-bottom:8px;"><i class="fas fa-chevron-right"></i> Ongoing Support</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="col-lg-3 col-md-6" style="flex:1; min-width:250px; padding:15px;">
+        <div class="footer-widget">
+          <h4 class="footer-title" style="color:#fff; margin-bottom:15px;">Contact Info</h4>
+
+          <div class="contact-info-footer">
+
+            <div class="contact-item" style="display:flex; margin-bottom:12px; color:#ccc;">
+              <i class="fas fa-map-marker-alt" style="margin-right:10px; font-size:18px;"></i>
+              <span>India<br>Remote Services Worldwide</span>
+            </div>
+
+            <div class="contact-item" style="display:flex; margin-bottom:12px; color:#ccc;">
+              <i class="fas fa-phone" style="margin-right:10px; font-size:18px;"></i>
+              <span>+91 81118 22008<br>+91 9778237224</span>
+            </div>
+
+            <div class="contact-item" style="display:flex; color:#ccc;">
+              <i class="fas fa-envelope" style="margin-right:10px; font-size:18px;"></i>
+              <span>webnox241@gmail.com<br>webnox241@gmail.com</span>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom" style="border-top:1px solid #333; margin-top:40px; padding-top:15px; display:flex; justify-content:space-between; flex-wrap:wrap; color:#ccc;">
+      <p style="margin:0;">© 2024 WebNox. All Rights Reserved.</p>
+      <div class="footer-bottom-links" style="display:flex; gap:20px;">
+        <a href="#" style="color:#ccc; text-decoration:none;">Privacy Policy</a>
+        <a href="#" style="color:#ccc; text-decoration:none;">Terms of Service</a>
+        <a href="#" style="color:#ccc; text-decoration:none;">Cookie Policy</a>
+        <a href="#contact" style="color:#ccc; text-decoration:none;">Support</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+
+      <!-- Footer -->
+      
+    </div>
+  </div>
+
+  <!-- Dependencies JS Files -->
+  <script src="assets/vandor/jquery/jquery.js"></script>
+  <script src="assets/vandor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="assets/vandor/popup/jquery.magnific-popup.min.js"></script>
+  <script src="assets/vandor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vandor/gsap/gsap.min.js"></script>
+  <script src="assets/vandor/gsap/ScrollSmoother.min.js"></script>
+  <script src="assets/vandor/gsap/ScrollTrigger.min.js"></script>
+  <script src="assets/vandor/gsap/SplitText.min.js"></script>
+  <script src="assets/vandor/gsap/SplitType.js"></script>
+  <script src="assets/vandor/gsap/customEase.js"></script>
+  <script src="assets/vandor/odometer/odometer.min.js"></script>
+  <script src="assets/vandor/odometer/waypoints.min.js"></script>
+  <script src="assets/vandor/menu/jquery.meanmenu.min.js"></script>
+  <script src="assets/vandor/backtop/backToTop.js"></script>
+  <script src="assets/vandor/nice-select/nice-select.js"></script>
+  <script src="assets/vandor/wow/wow.min.js"></script>
+  <!-- Template Main JS File -->
+  <script src="assets/vandor/common-js/common.js"></script>
+  <script src="assets/js/main.js"></script>
+
+  <script>
+    // Single page navigation functionality
+    $(document).ready(function() {
+      // Smooth scroll for navigation links
+      $('a[href^="#"]').on('click', function(e) {
+        e.preventDefault();
+        
+        var target = this.hash;
+        var $target = $(target);
+        
+        $('html, body').stop().animate({
+          'scrollTop': $target.offset().top - 80
+        }, 900, 'swing', function() {
+          window.location.hash = target;
+        });
+        
+        // Update active nav item
+        $('.nav-link').removeClass('active-menu-item');
+        $(this).addClass('active-menu-item');
+        
+        // Close mobile menu if open
+        $('#side-info-close').trigger('click');
+      });
+      
+      // Mobile menu links
+      $('.mobile-nav-link').on('click', function() {
+        $('#side-info-close').trigger('click');
+      });
+      
+      // Update active menu item on scroll
+      $(window).on('scroll', function() {
+        var scrollPos = $(document).scrollTop() + 100;
+        
+        $('.single-page-section').each(function() {
+          var top = $(this).offset().top;
+          var bottom = top + $(this).outerHeight();
+          
+          if (scrollPos >= top && scrollPos <= bottom) {
+            var id = $(this).attr('id');
+            $('.nav-link').removeClass('active-menu-item');
+            $('.nav-link[href="#' + id + '"]').addClass('active-menu-item');
+          }
+        });
+      });
+      
+      // Initialize odometer
+      $('.odometer').each(function() {
+        $(this).html($(this).data('count'));
+      });
+      
+      // Initialize Swiper for milestones
+      var milestoneSwiper = new Swiper('.milestone-2__active', {
+        slidesPerView: 1,
+        spaceBetween: 30,
+        loop: true,
+        navigation: {
+          nextEl: '.milestone-2-next',
+          prevEl: '.milestone-2-prev',
+        },
+        breakpoints: {
+          768: {
+            slidesPerView: 2,
+          },
+          992: {
+            slidesPerView: 3,
+          }
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>
